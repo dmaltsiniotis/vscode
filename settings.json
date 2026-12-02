@@ -179,4 +179,5 @@
     "[javascript]": {
         "editor.defaultFormatter": "vscode.typescript-language-features"
     },
+    "editor.fontFamily": "'Intel One Mono', Menlo, Monaco, 'Courier New', monospace",
 }
